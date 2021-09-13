@@ -1,5 +1,8 @@
 # English
+† On mac and linux, I would recommend running it as python, as it will give better performance. 30fps camera on python will be 12fps on mac and 10fps on linux in the executable file.
+
 Download the binary that matches your OS from the release. Then unzip it and follow the steps below.
+
 ## Windows 
 ![image](https://user-images.githubusercontent.com/22733958/132952932-a0001c1b-b28b-44be-a7bd-30755ae8ca94.png)  
 Run NonMouse.exe
@@ -30,9 +33,11 @@ The first step is to follow the instructions above, and the next is just a click
 ## Linux
 
 ![Screenshot from 2021-09-12 00-36-46](https://user-images.githubusercontent.com/22733958/132953337-cf808fd8-0bf6-4cbc-9b9f-fb80268bd060.png)  
-Run NonMouse in the folder. However, at the moment, it only gives about 10 fps, so I recommend running it as python.
+Run NonMouse in the folder. 
 
 # 日本語
+† macとlinuxにおいては、pythonとして実行したほうが、性能が出るので、そちらをおすすめします。pythonだと30fpsでるカメラでも、実行可能ファイルでは、macだと12fps,linuxだと10fps程度になってしまいます。
+
 リリースからOSに合わせたバイナリをダウンロードしてください。そして、解凍して、以下の手順に従います。
 ## Windows  
 ![image](https://user-images.githubusercontent.com/22733958/132952932-a0001c1b-b28b-44be-a7bd-30755ae8ca94.png)  
@@ -66,4 +71,4 @@ Run NonMouse in the folder. However, at the moment, it only gives about 10 fps, 
 ## Linux  
 <img width="700" alt="スクリーンショット 2021-09-12 午前0 02 20" src="https://user-images.githubusercontent.com/22733958/132953337-cf808fd8-0bf6-4cbc-9b9f-fb80268bd060.png">   
 
-フォルダー内のNonMouseを実行。ただ、いまのところ、10fps程度しか出ないので、pythonとして実行することをおすすめします。
+フォルダー内のNonMouseを実行。
