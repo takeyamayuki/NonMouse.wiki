@@ -5,10 +5,11 @@ Download the binary that matches your OS from the release. Then unzip it and fol
 Run NonMouse.exe
 
 ## Mac 
- 
+First, run `brew install tcl-tk` in the terminal. 
+
 <img width="400" alt="スクリーンショット 2021-09-12 午前0 21 58" src="https://user-images.githubusercontent.com/22733958/132952856-21526499-14c0-4548-8b9d-17235373bfd0.png">    
 
-Run NonMouse, then the following screen will appear, click OK.  
+Next, run NonMouse in the folder, then the following screen will appear, click OK.  
 
 <img width="372" alt="スクリーンショット 2021-09-11 午後11 56 39" src="https://user-images.githubusercontent.com/22733958/132952245-36befc8c-d751-4665-980e-a2fd2d5c2424.png">  
 
@@ -38,9 +39,11 @@ Run NonMouse in the folder. However, at the moment, it only gives about 10 fps, 
    
 を実行。
 ## Mac  
+まず、ターミナルで`brew install tcl-tk`を実行。  
+
 <img width="400" alt="スクリーンショット 2021-09-12 午前0 21 58" src="https://user-images.githubusercontent.com/22733958/132952856-21526499-14c0-4548-8b9d-17235373bfd0.png">  
 
-を実行。すると、以下の画面が出るので、OKをクリック 
+次に、リリースフォルダー内のNonMouseを実行。すると、以下の画面が出るので、OKをクリック 
  
 <img width="372" alt="スクリーンショット 2021-09-11 午後11 56 39" src="https://user-images.githubusercontent.com/22733958/132952245-36befc8c-d751-4665-980e-a2fd2d5c2424.png"> 
  
