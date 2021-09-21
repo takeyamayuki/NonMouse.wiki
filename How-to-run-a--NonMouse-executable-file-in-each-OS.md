@@ -32,8 +32,8 @@ The first step is to follow the instructions above, and the next is just a click
 
 ## Linux
 
-![Screenshot from 2021-09-12 00-36-46](https://user-images.githubusercontent.com/22733958/132953337-cf808fd8-0bf6-4cbc-9b9f-fb80268bd060.png)  
-Run NonMouse in the folder. 
+Run it as a python file.
+ 
 
 # 日本語
 † macとlinuxにおいては、pythonとして実行したほうが、性能が出るので、そちらをおすすめします。pythonだと30fpsでるカメラでも、実行可能ファイルでは、macだと12fps,linuxだと10fps程度になってしまいます。
@@ -69,6 +69,4 @@ Run NonMouse in the folder.
 最初に、以上の手順を踏めば次からはクリックだけで実行できます。  
 
 ## Linux  
-<img width="700" alt="スクリーンショット 2021-09-12 午前0 02 20" src="https://user-images.githubusercontent.com/22733958/132953337-cf808fd8-0bf6-4cbc-9b9f-fb80268bd060.png">   
-
-フォルダー内のNonMouseを実行。
+pythonファイルとして実行してください。
