@@ -1,5 +1,4 @@
 # English
-† On mac and linux, I would recommend running it as python, as it will give better performance. 30fps camera on python will be 12fps on mac and 10fps on linux in the executable file.
 
 Download the binary that matches your OS from the release. Then unzip it and follow the steps below.
 
@@ -8,6 +7,8 @@ Download the binary that matches your OS from the release. Then unzip it and fol
 Run NonMouse.exe
 
 ## Mac 
+† On mac, I would recommend running it as python, as it will give better performance. 30fps camera on python will be 12fps on mac in the executable file.
+
 First, run `brew install tcl-tk` in the terminal. 
 
 <img width="400" alt="スクリーンショット 2021-09-12 午前0 21 58" src="https://user-images.githubusercontent.com/22733958/132952856-21526499-14c0-4548-8b9d-17235373bfd0.png">    
@@ -31,19 +32,20 @@ This still doesn't allow the app to access the camera and mouse cursor, so I wen
 The first step is to follow the instructions above, and the next is just a click away.  
 
 ## Linux
-
 Run it as a python file.
  
 
 # 日本語
-† macとlinuxにおいては、pythonとして実行したほうが、性能が出るので、そちらをおすすめします。pythonだと30fpsでるカメラでも、実行可能ファイルでは、macだと12fps,linuxだと10fps程度になってしまいます。
 
 リリースからOSに合わせたバイナリをダウンロードしてください。そして、解凍して、以下の手順に従います。
+
 ## Windows  
 ![image](https://user-images.githubusercontent.com/22733958/132952932-a0001c1b-b28b-44be-a7bd-30755ae8ca94.png)  
    
 を実行。
 ## Mac  
+†　macにおいてはpythonとして実行したほうが性能が出るので、そちらをおすすめします。pythonだと30fpsでるカメラでも、実行可能ファイルでは、macだと12fps程度になってしまいます。
+
 まず、ターミナルで`brew install tcl-tk`を実行。  
 
 <img width="400" alt="スクリーンショット 2021-09-12 午前0 21 58" src="https://user-images.githubusercontent.com/22733958/132952856-21526499-14c0-4548-8b9d-17235373bfd0.png">  
