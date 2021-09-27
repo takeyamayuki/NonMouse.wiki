@@ -24,12 +24,14 @@ Next, go to System Preferences, go to "Security and Privacy," open the "General"
 When the following screen appears, click "Open".  
 <img width="372" alt="スクリーンショット 2021-09-11 午後11 57 08" src="https://user-images.githubusercontent.com/22733958/132952293-72de3d98-4164-425e-a479-d2b423d4e428.png">  
 
-This still doesn't allow the app to access the camera and mouse cursor, so I went to System Preferences and under "Privacy" in "Security and Privacy", in the "Accessibility" and "Camera" sections, I added a terminal as shown below.  
+This still doesn't allow the app to access the camera and mouse cursor, so go to System Preferences and under "Privacy" in "Security and Privacy", in the "Accessibility" and "Camera" sections, add a terminal as shown below.  
 
 <img width="780" alt="スクリーンショット 2021-09-12 午前0 02 20" src="https://user-images.githubusercontent.com/22733958/132952303-60625f12-ab31-4480-a0f9-31e5bb302333.png">  
 <img width="780" alt="スクリーンショット 2021-09-12 午前0 02 31" src="https://user-images.githubusercontent.com/22733958/132952309-e400f479-c082-456f-a82c-bd71f5ba15a9.png">  
     
-The first step is to follow the instructions above, and the next is just a click away.  
+Lastly, run `sudo /path/to/NonMouse` in the terminal. Please change `/path/to/NonMoue` according to your personal environment.　If you download it normally, you will get `/Users/XXX/Downloads/mac-x86_64-0.3.0/NonMouse` (XXX is your user name).
+
+Next time, just `sudo /path/to/NonMouse` to run it. 
 
 ## Linux
 Run it as a python file.
@@ -68,7 +70,9 @@ Run it as a python file.
 
 <img width="780" alt="スクリーンショット 2021-09-12 午前0 02 31" src="https://user-images.githubusercontent.com/22733958/132952309-e400f479-c082-456f-a82c-bd71f5ba15a9.png">    
    
-最初に、以上の手順を踏めば次からはクリックだけで実行できます。  
+最後に、ターミナルで `sudo /path/to/NonMouse` を実行します。なお、`/path/to/NonMoue`は各自の環境に合わせて変更してください。普通にダウンロードすれば、`/Users/XXX/Downloads/mac-x86_64-0.3.0/NonMouse`(XXXは自分のユーザー名です)
+
+次からは、`sudo /path/to/NonMouse`だけで実行できます。 
 
 ## Linux  
 pythonファイルとして実行してください。
